@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>OAuth Callback</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+  </head>
+  <body>
+    <script>
+      // This page is opened as the OAuth redirect target. It extracts the `code` param
+      // and posts it back to the opener window, then closes itself. Works for popup flows.
+      (function(){
+        try {
+          const params = new URLSearchParams(window.location.search)
+          const code = params.get('code')
+          const state = params.get('state')
+          if (code && window.opener && !window.opener.closed) {
+            window.opener.postMessage({ type: 'oauth-code', provider: 'google', code, state }, '*')
+            // Optional: show a friendly message for manual close
+            document.body.innerText = 'Authorization complete. You can close this window.'
+            setTimeout(() => window.close(), 1200)
+          } else {
+            document.body.innerText = 'Missing code or opener.'
+          }
+        } catch (e) {
+          document.body.innerText = 'OAuth callback error: ' + (e && e.message)
+        }
+      })()
+    </script>
+  </body>
+</html>

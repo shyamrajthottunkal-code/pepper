@@ -1,0 +1,19 @@
+{
+  "name": "antygr-oauth-backend",
+  "version": "0.1.0",
+  "description": "Minimal OAuth exchange backend for PEPPER AI Assistant (demo only)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.4.0",
+    "chrono-node": "^2.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "mongoose": "^9.0.1",
+    "uuid": "^13.0.0"
+  }
+}

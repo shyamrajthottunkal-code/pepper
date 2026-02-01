@@ -1,0 +1,50 @@
+:root {
+  /* Brand Colors - Cyber/Neon Theme */
+  --color-bg-main: #030014;
+  /* Deep Space/Void Black */
+  --color-bg-card: rgba(10, 10, 40, 0.6);
+  /* Glassy Blue */
+  --color-bg-card-hover: rgba(20, 20, 60, 0.7);
+
+  --color-primary: #00F0FF;
+  /* Neon Cyan */
+  --color-secondary: #7000FF;
+  /* Electric Purple */
+  --color-accent: #FF0055;
+  /* Neon Pink/Red */
+
+  --color-text-main: #FFFFFF;
+  --color-text-muted: #A0B0D0;
+
+  --color-border: rgba(0, 240, 255, 0.3);
+  --color-border-glow: rgba(112, 0, 255, 0.5);
+
+  /* Gradients */
+  --gradient-main: radial-gradient(circle at top center, #100530 0%, #030014 100%);
+  --gradient-glass: linear-gradient(180deg, rgba(30, 30, 80, 0.4) 0%, rgba(10, 10, 30, 0.2) 100%);
+  --gradient-holo: linear-gradient(135deg, rgba(0, 240, 255, 0.1), rgba(112, 0, 255, 0.1));
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Borders */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows / Glow */
+  --shadow-glow: 0 0 20px rgba(0, 240, 255, 0.3);
+  --shadow-card: 0 8px 32px 0 rgba(0, 0, 0, 0.6);
+  --shadow-neon: 0 0 10px var(--color-primary), 0 0 20px var(--color-primary);
+
+  /* Fonts */
+  --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Space Mono', 'Courier New', monospace;
+  --font-display: 'Orbitron', 'Inter', sans-serif;
+  /* For Headers */
+}
